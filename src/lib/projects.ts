@@ -56,7 +56,7 @@ export const projects: Array<ProjectInfo> = [
 			'<a class="chip" href="https://github.com/fuzdev/tsv">source</a> <a class="chip" href="https://tsv.fuz.dev/">playground</a>'
 	},
 	{
-		description: 'task runner, codegen, and checks for web projects, becoming its own V8 runtime',
+		description: 'security-first JS runtime and toolchain on V8',
 		homepage: 'https://gro.fuz.dev/',
 		logo: 'logo.svg',
 		logo_alt: 'a pixelated green oak acorn with a glint of sun',

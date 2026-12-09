@@ -78,7 +78,7 @@ const projects_metadata: Array<ProjectMetadata> = [
 		repo: '@fuzdev/gro',
 		title: '<a href="https://github.com/fuzdev/gro">Gro</a>',
 		glyph: null,
-		description: 'task runner, codegen, and checks for web projects, becoming its own V8 runtime',
+		description: 'security-first JS runtime and toolchain on V8',
 		status: 'experimental',
 		subtitle: `<a class="chip" href="https://github.com/fuzdev/gro">source</a> <a class="chip" href="https://www.npmjs.com/package/@fuzdev/gro">npm</a>`
 	}
