@@ -18,8 +18,11 @@ const config: GitopsConfig = {
 		'tsv.fuz.dev',
 		'zzz',
 		'cord',
+		'fuz_forge',
+		'forum.fuz.dev',
+		'docs.fuz.dev',
+		'fuz.dev',
 		'ryanatkn.com'
-		// 'fuz.dev',
 	]
 };
 
