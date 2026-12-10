@@ -9,12 +9,13 @@
 		logo_gro,
 		logo_fuz_util,
 		logo_svelte_docinfo,
-		logo_tsv
+		logo_tsv,
+		logo_cord,
+		logo_zzz
 	} from '@fuzdev/fuz_ui/logos.ts';
 	import { ensure_end, strip_start } from '@fuzdev/fuz_util/string.ts';
 
 	import type { ProjectInfo } from '#lib/project.ts';
-	import { logo_cord, logo_zzz } from './logos.ts';
 
 	const {
 		project
