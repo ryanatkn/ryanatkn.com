@@ -47,7 +47,7 @@
 		style:min-height="var(--icon_size_xl)"
 	>
 		{#if logo_data}
-			<Svg data={logo_data} />
+			<Svg data={logo_data} size="var(--icon_size_xl)" />
 		{:else if project.homepage && project.logo}
 			<img
 				src="{ensure_end(project.homepage, '/')}{strip_start(project.logo, '/')}"
