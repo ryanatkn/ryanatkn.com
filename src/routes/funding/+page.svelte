@@ -35,7 +35,11 @@
 				apps for easily building websites and powerful native systems. Fuz values user control,
 				security, performance, and interoperability, and idealizes an integrated system of a
 				particular taste, centered on Linux, Rust, and the web with TypeScript/CSS/Svelte,
-				supporting Windows and macOS in some tools, and mobile aspirationally.
+				supporting Windows and macOS in some tools, and mobile aspirationally. For the story behind
+				it, read the
+				<a href="https://www.fuz.dev/blog/1-fuz-is-a-free-software-stack-for-human-agency">
+					intro post
+				</a>.
 			</p>
 			<p>
 				My plan is for Fuz to accept donations directly and transparently, if such support

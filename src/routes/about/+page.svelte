@@ -41,9 +41,12 @@
 			<p>
 				My software is
 				<a class="u-url" rel="me" href="https://github.com/ryanatkn">open source on GitHub</a>, and
-				my main project is <a href="https://www.fuz.dev/">Fuz</a>, a zippy stack for human agency.
-				This website's homepage lists my <a class="u-url" href={resolve('/')}>ongoing projects</a>,
-				and my work is funded by public <a href={resolve('/funding')}>donations</a>.
+				my main project is <a href="https://www.fuz.dev/">Fuz</a>
+				(<a href="https://www.fuz.dev/blog/1-fuz-is-a-free-software-stack-for-human-agency">
+					intro post
+				</a>), a zippy stack for human agency. This website's homepage lists my
+				<a class="u-url" href={resolve('/')}>ongoing projects</a>, and my work is funded by public
+				<a href={resolve('/funding')}>donations</a>.
 			</p>
 			<p>
 				I work on the web because for all its flaws, it's our best collectively-governed platform
