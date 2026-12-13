@@ -8,7 +8,8 @@ import{D as e,E as t,H as n,I as r,J as i,O as a,V as o,X as s,Z as c,a as l,c a
 				apps for easily building websites and powerful native systems. Fuz values user control,
 				security, performance, and interoperability, and idealizes an integrated system of a
 				particular taste, centered on Linux, Rust, and the web with TypeScript/CSS/Svelte,
-				supporting Windows and macOS in some tools, and mobile aspirationally.</p> <p>My plan is for Fuz to accept donations directly and transparently, if such support
+				supporting Windows and macOS in some tools, and mobile aspirationally. For the story behind
+				it, read the <a href="https://www.fuz.dev/blog/1-fuz-is-a-free-software-stack-for-human-agency">intro post</a>.</p> <p>My plan is for Fuz to accept donations directly and transparently, if such support
 				materializes. Until then, my personal <a href="https://github.com/sponsors/ryanatkn">GitHub Sponsors</a> and <a href="https://www.patreon.com/ryanatkn">Patreon</a> are the ways to support it.</p> <p>On GitHub I'm <a href="https://github.com/ryanatkn">@ryanatkn</a> and I maintain <a href="https://github.com/fuzdev">@fuzdev</a>, and I blog on <a>this website</a> and <a href="https://www.fuz.dev/blog">fuz.dev/blog</a>.</p></div></section> <section class="box row_wrap gap_md"><div class="display:contents"><!></div> <!></section> <section class="panel p_sm shadow_md width:100%"><div class="panel shade_00 p_xl shadow_xs"><p>In 2011 I began my first job as a professional web developer, and I was quickly hooked by
 				open source. In 2019 I started <a href="https://github.com/ryanatkn?tab=overview&amp;from=2019-12-01&amp;to=2019-12-31">publishing most of my code</a> as I wrote it, and set out to produce high quality and reusable software with TypeScript,
 				Svelte, and Rust, working full-time in public and continuing today. Some apps and tools that
