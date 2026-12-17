@@ -56,7 +56,7 @@
 		</div>
 	</section>
 	<section class="box row_wrap gap_md">
-		<div class="display:contents" style:--link_color="var(--palette_b_50)">
+		<div class="display:contents" style:--link_color="var(--palette_b_60)">
 			<!-- TODO hacky with max-width -->
 			<Card href="https://github.com/sponsors/ryanatkn" style="max-width: 100%">
 				{#snippet icon()}
@@ -99,7 +99,7 @@
 				<a
 					class="white-space:nowrap"
 					href="https://github.com/sponsors/ryanatkn"
-					style:--link_color="var(--palette_b_50)"
+					style:--link_color="var(--palette_b_60)"
 				>
 					<Svg data={logo_github} size="var(--font_size_md)" fill="var(--palette_b_50)" inline />
 					GitHub Sponsors
@@ -108,7 +108,7 @@
 				<a
 					class="white-space:nowrap"
 					href="https://www.patreon.com/ryanatkn"
-					style:--link_color="var(--palette_d_50)"
+					style:--link_color="var(--palette_d_60)"
 				>
 					<PatreonLogo size="var(--font_size_md)" fill="var(--palette_d_50)" inline /> Patreon
 				</a> helps me a lot for the signal it sends to potential funders. The only rewards are
