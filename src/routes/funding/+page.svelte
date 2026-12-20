@@ -32,11 +32,11 @@
 			<p>
 				I'm working on several projects, but the main one is Fuz, "a zippy stack for human agency",
 				online at <a href="https://www.fuz.dev/">fuz.dev</a>. It's a set of tools, libraries, and
-				apps for easily building websites and powerful native systems. Fuz values user control,
-				security, performance, and interoperability, and idealizes an integrated system of a
-				particular taste, centered on Linux, Rust, and the web with TypeScript/CSS/Svelte,
-				supporting Windows and macOS in some tools, and mobile aspirationally. For the story behind
-				it, read the
+				apps for easily building websites and powerful native systems. Fuz values user control and
+				understanding, security, performance, and interoperability, and idealizes an integrated
+				system of a particular taste, centered on Linux, Rust, and the web with
+				TypeScript/CSS/Svelte, supporting Windows and macOS in some tools, and mobile
+				aspirationally. For the story behind it, read the
 				<a href="https://www.fuz.dev/blog/1-fuz-is-a-free-software-stack-for-human-agency">
 					intro post
 				</a>.
