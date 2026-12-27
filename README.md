@@ -8,7 +8,7 @@
 ## usage
 
 ```bash
-# node >= 20.10
+# node >= 24.14
 npm i
 # then
 npm run dev

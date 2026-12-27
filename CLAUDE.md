@@ -1,6 +1,9 @@
 # ryanatkn.com
 
-Personal site (`@ryanatkn/ryanatkn.com`) — a SvelteKit app.
+Personal site (`ryanatkn/ryanatkn.com`) — a SvelteKit app.
+
+`src/routes/+layout.ts` prerenders every page and turns client-side rendering
+off (`csr = false`), so nothing in a page hydrates. `/modules` turns it back on.
 
 ## Project & repo data
 
