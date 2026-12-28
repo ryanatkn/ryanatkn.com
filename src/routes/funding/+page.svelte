@@ -86,6 +86,13 @@
 				Svelte, and Rust, working full-time in public and continuing today. Some apps and tools that
 				build on the stack are in progress. More <a href={resolve('/about')}>about me</a>.
 			</p>
+			<p>
+				Here's my last 8 years of
+				<a href="https://github.com/ryanatkn?tab=overview&from=2019-12-01&to=2019-12-31">
+					public commits
+				</a>, minus a project that was rewritten as <a href="https://app.fuz.dev/">fuz_app</a> and
+				<a href="https://cord.fuz.dev/">Cord</a>, January 2020 to April 2024:
+			</p>
 			<img
 				class="mb_lg"
 				src={asset('my-github-activity-2019-to-2026.webp')}
