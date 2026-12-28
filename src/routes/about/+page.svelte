@@ -45,7 +45,7 @@
 				(<a href="https://www.fuz.dev/blog/1-fuz-is-a-free-software-stack-for-human-agency">
 					intro post
 				</a>), a zippy stack for human agency. This website's homepage lists my
-				<a class="u-url" href={resolve('/')}>ongoing projects</a>, and my work is funded by public
+				<a class="u-url" href={resolve('/')}>ongoing projects</a>, and I accept public
 				<a href={resolve('/funding')}>donations</a>.
 			</p>
 			<p>
