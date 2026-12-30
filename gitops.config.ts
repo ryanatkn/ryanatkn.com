@@ -21,7 +21,6 @@ const config: GitopsConfig = {
 		'zzz',
 		'cord',
 		'fuz_forge',
-		'forum.fuz.dev',
 		'docs.fuz.dev',
 		'fuz.dev',
 		'ryanatkn.com'
