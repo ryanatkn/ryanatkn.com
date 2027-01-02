@@ -45,12 +45,12 @@ gro deploy
 [Svelte](https://github.com/sveltejs/svelte) ∙
 [SvelteKit](https://github.com/sveltejs/kit) ∙
 [Vite](https://github.com/vitejs/vite) ∙
-[esbuild](https://github.com/evanw/esbuild) ∙
+[Rolldown](https://github.com/rolldown/rolldown) ∙
 [Gro](https://github.com/fuzdev/gro) ∙
 [Fuz](https://github.com/fuzdev/fuz_ui) ∙
 [fuz_css](https://github.com/fuzdev/fuz_css) ∙
 [ESLint](https://github.com/eslint/eslint) ∙
-[Prettier](https://github.com/prettier/prettier) ∙
+[tsv](https://github.com/fuzdev/tsv) ∙
 & [more](package.json)
 
 ## license [🐦](https://wikipedia.org/wiki/Free_and_open-source_software)
